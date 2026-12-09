@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="primary_blue">#0560FA</color>
+    <color name="text_dark">#3A3A3A</color>
+    <color name="text_gray">#A7A7A7</color>
+    <color name="hint_gray">#CFCFCF</color>
+    <color name="search_bg">#CFCFCF</color>
+    <color name="border_gray">#A7A7A7</color>
+    <color name="header_divider">#E6E6E6</color>
+    <color name="google_orange">#EC8000</color>
+    <color name="eye_dark">#141414</color>
+</resources>
